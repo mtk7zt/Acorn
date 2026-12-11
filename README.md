@@ -39,7 +39,6 @@ The repository provides:
 - **Grounded ATS Intelligence**:
   - Memory-only Zero-PII redaction (emails, phones, SIN/SSN, LinkedIn, street addresses).
   - Trending 2026 tech stack competency parsing (FastAPI, Tailwind, Snowflake, Kafka, Datadog, Prometheus, etc.).
-  - Human-sounding, quantified Google XYZ bullet points displaying genuine business impact (e.g. 99.9% uptime, 35% latency drop, 45+ daily tickets with 98% SLA, 40% cycle time reduction).
   - Systematic Job Description (JD) breakdown and resume gap analysis.
 - **Omnichannel Telegram Bot & Edge Gateway (`cloudflare-worker/`)**:
   - Cloudflare Worker running Google Gemini Flash conversational intelligence with 50-message KV memory.
@@ -77,9 +76,6 @@ Strict priority for the Greater Toronto Area (GTA Priority 1), Outer GTA (Priori
 ### Privacy by design & data sovereignty
 Resume and profile text is sanitized in-memory before keyword evaluation. Users retain full data sovereignty with one-click data wiping (`/forget` or `DELETE /v1/privacy/data`).
 
-### Grounded impact with numerical quantification
-ATS suggestions showcase tangible business value and realistic numerical metrics formatted via Google XYZ principles to pass modern ATS filters without fabricating candidate credentials.
-
 ---
 
 ## Core Capabilities
@@ -93,7 +89,7 @@ ATS suggestions showcase tangible business value and realistic numerical metrics
 | **Acorn Signal & Briefing** | Implemented in domain, SQLite, and Web prototype | User-customized morning briefing schedule |
 | **Telegram Bot Experience** | Live edge webhook with Gemini Flash controls | Telegram Mini-App (TMA) embedding |
 | **Web Application** | Full React 18 / Vite 6 app in `apps/web/` | Production deployment to Cloudflare Pages |
-| **ATS Resume & JD Engine** | Quantified XYZ statements + skill breakdown | Real-time interactive resume editor |
+| **ATS Resume & JD Engine** | Resume gap analysis + skill breakdown | Real-time interactive resume editor |
 | **Living Mascot System** | SVG state-machine in `apps/web/` | Cross-platform Rive animations |
 | **Native Mobile Apps** | Documented specifications in `docs/` | React Native / Flutter (iOS & Android) |
 
