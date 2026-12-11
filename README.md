@@ -170,7 +170,7 @@ flowchart TD
 │   │   ├── signals.py                     # Signal, SignalStatus, MorningBriefing
 │   │   ├── activity.py                    # ActivityEvent audit logging
 │   │   ├── models.py                      # JobListing, ATSMatchResult, canonical fingerprint
-│   │   ├── security.py                    # PII redactor, quantified XYZ engine, JD breakdown
+│   │   ├── security.py                    # PII redactor, bullet templates, JD breakdown
 │   │   ├── geofence.py                    # Canadian geographic qualification
 │   │   └── velocity.py                    # Freshness ranking & saturation detection
 │   ├── infrastructure/
